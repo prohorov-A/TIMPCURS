@@ -1,7 +1,3 @@
-/** @file
- *  @brief Программа-клиент, вариант 14: текстовый вход, двоичный выход,
- *         int32_t, MD5, соль формирует клиент.
- */
 #include <iostream>
 #include "interface.h"
 #include "reader.h"
