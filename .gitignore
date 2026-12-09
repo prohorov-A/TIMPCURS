@@ -1,0 +1,5 @@
+client
+tests
+*.o
+*.bin
+data_test.txt
